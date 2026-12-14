@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { faqJsonLd } from "@/lib/tool-guides";
 
 export const metadata: Metadata = {
   title: "JPG to PDF Converter Online Free | RizzPDF",
@@ -24,6 +25,7 @@ const jsonLd = {
       "description": "Convert JPG and other images to PDF online for free. Browser-based, no upload needed.",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     },
+    faqJsonLd("jpg-to-pdf"),
     {
       "@type": "BreadcrumbList",
       "itemListElement": [

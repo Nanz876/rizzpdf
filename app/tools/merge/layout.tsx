@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { faqJsonLd } from "@/lib/tool-guides";
 
 export const metadata: Metadata = {
   title: "Merge PDF Files Online Free — No Upload Needed | RizzPDF",
@@ -24,6 +25,7 @@ const jsonLd = {
       "description": "Combine multiple PDF files into one document online, free, with no file upload required.",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     },
+    faqJsonLd("merge"),
     {
       "@type": "BreadcrumbList",
       "itemListElement": [

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { faqJsonLd } from "@/lib/tool-guides";
 
 export const metadata: Metadata = {
   title: "Compress PDF Online Free — Reduce File Size | RizzPDF",
@@ -24,6 +25,7 @@ const jsonLd = {
       "description": "Reduce PDF file size online for free. Browser-based — files never uploaded to a server.",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     },
+    faqJsonLd("compress"),
     {
       "@type": "BreadcrumbList",
       "itemListElement": [

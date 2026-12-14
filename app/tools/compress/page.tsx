@@ -1,7 +1,6 @@
 "use client";
 import { logTool } from "@/lib/logTool";
 import { useState, useCallback, useEffect } from "react";
-import Link from "next/link";
 import ToolShell from "@/components/ToolShell";
 import UploadZone from "@/components/UploadZone";
 import WorkspaceBar from "@/components/pdf/WorkspaceBar";
@@ -255,25 +254,6 @@ export default function CompressPage() {
         </div>
       )}
 
-      {/* SEO copy block */}
-      <div className="bg-white rounded-2xl border border-gray-200 p-6 mt-2 space-y-4 text-sm text-gray-600 leading-relaxed">
-        <h2 className="text-base font-bold text-gray-900">How to compress a PDF to reduce file size</h2>
-        <ol className="list-decimal list-inside space-y-2">
-          <li>Upload your PDF using the drop zone above</li>
-          <li>Choose a level — <strong>Recommended</strong> works well for most files, or pick <strong>Target size</strong> to aim for an exact size (e.g. under your email attachment limit)</li>
-          <li>Click <strong>Compress PDF</strong> to download the smaller file</li>
-        </ol>
-        <p>
-          This tool recompresses only the raster images embedded in your PDF — photos, scans, and graphics.
-          Text, fonts, and vector graphics are left completely untouched, so <strong>text stays selectable
-          and searchable</strong> in the output. Savings depend on how many images your PDF contains.
-        </p>
-        <p>
-          For very large PDFs with few images, consider{" "}
-          <Link href="/tools/delete-pages" className="text-red-600 hover:underline font-medium">removing unnecessary pages</Link>
-          {" "}instead — that reduces file size while keeping everything intact.
-        </p>
-      </div>
     </ToolShell>
   );
 }

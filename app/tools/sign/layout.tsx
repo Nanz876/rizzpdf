@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { faqJsonLd } from "@/lib/tool-guides";
 
 export const metadata: Metadata = {
   title: "Sign PDF Online Free — Draw or Upload Signature | RizzPDF",
@@ -24,6 +25,7 @@ const jsonLd = {
       "description": "Sign PDF files online for free. Draw or upload a signature and place it precisely on any page.",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     },
+    faqJsonLd("sign"),
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
