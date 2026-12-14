@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { faqJsonLd } from "@/lib/tool-guides";
 
 const TITLE = "Word to PDF Free — Convert DOCX to PDF in Your Browser | RizzPDF";
 const DESCRIPTION =
@@ -37,6 +38,7 @@ const jsonLd = {
         "Convert a Word .docx into a PDF with real, selectable text, in your browser. Headings, formatting, lists, tables, images and hyperlinks are re-created; exact Word pagination is not.",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     },
+    faqJsonLd("word-to-pdf"),
     {
       "@type": "BreadcrumbList",
       "itemListElement": [

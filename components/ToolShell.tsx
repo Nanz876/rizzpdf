@@ -3,6 +3,8 @@ import Footer from "@/components/Footer";
 import Link from "next/link";
 import React from "react";
 import NextSteps from "@/components/NextSteps";
+import ToolGuide from "@/components/ToolGuide";
+import { TOOL_GUIDE_BY_NAME } from "@/lib/tool-guides";
 
 const MORE_TOOLS = [
   { name: "Merge PDF", href: "/tools/merge" },
@@ -109,6 +111,7 @@ export default function ToolShell({ name, description, icon, svgIcon, steps, chi
           )}
           {children}
           <NextSteps />
+          {TOOL_GUIDE_BY_NAME[name] && <ToolGuide guide={TOOL_GUIDE_BY_NAME[name]} />}
         </div>
       </main>
 

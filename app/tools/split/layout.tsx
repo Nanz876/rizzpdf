@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { faqJsonLd } from "@/lib/tool-guides";
 
 export const metadata: Metadata = {
   title: "Split PDF Online Free — Extract Pages Instantly | RizzPDF",
@@ -24,6 +25,7 @@ const jsonLd = {
       "description": "Split a PDF into individual pages or extract custom page ranges, free in your browser.",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     },
+    faqJsonLd("split"),
     {
       "@type": "BreadcrumbList",
       "itemListElement": [

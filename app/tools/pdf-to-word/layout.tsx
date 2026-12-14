@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
+import { faqJsonLd } from "@/lib/tool-guides";
+
+const TITLE = "PDF to Word Converter Online Free — No Email Required | RizzPDF";
+const DESCRIPTION =
+  "Convert PDF to an editable Word (.docx) document free in your browser. Text, headings, images and simple tables carry over. No sign-up, no email, no file upload.";
+const URL = "https://www.rizzpdf.com/tools/pdf-to-word";
 
 export const metadata: Metadata = {
-  title: "PDF to Word Converter — Free, No Email Required",
-  description:
-    "Convert PDF to editable Word (.docx) documents free in your browser. No sign-up, no file uploads. Extract text from any PDF instantly.",
+  title: TITLE,
+  description: DESCRIPTION,
   keywords: [
     "PDF to Word",
     "convert PDF to Word online free",
@@ -12,14 +17,44 @@ export const metadata: Metadata = {
     "free PDF to Word converter",
     "convert PDF to editable Word",
   ],
-  alternates: { canonical: "https://www.rizzpdf.com/tools/pdf-to-word" },
+  alternates: { canonical: URL },
   openGraph: {
-    title: "PDF to Word Converter — Free, No Email Required",
+    title: "PDF to Word Converter Online Free | RizzPDF",
     description: "Convert PDF to editable Word (.docx) free in your browser. No sign-up, no uploads.",
-    url: "https://www.rizzpdf.com/tools/pdf-to-word",
+    url: URL,
   },
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PDF to Word — RizzPDF",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "url": URL,
+      "description":
+        "Convert a PDF into an editable Word .docx document in your browser. Text, headings, images and simple tables are rebuilt; the file is never uploaded.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    },
+    faqJsonLd("pdf-to-word"),
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.rizzpdf.com" },
+        { "@type": "ListItem", "position": 2, "name": "PDF Tools", "item": "https://www.rizzpdf.com/tools" },
+        { "@type": "ListItem", "position": 3, "name": "PDF to Word", "item": URL },
+      ],
+    },
+  ],
+};
+
 export default function PdfToWordLayout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      {children}
+    </>
+  );
 }
